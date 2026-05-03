@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Details</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>User Details</h1>
+
+  <div class="card">
+    <p><strong>ID:</strong> <%= user.id %></p>
+    <p><strong>First Name:</strong> <%= user.firstName %></p>
+    <p><strong>Last Name:</strong> <%= user.lastName %></p>
+    <p><strong>Gender:</strong> <%= user.gender %></p>
+    <p><strong>Age:</strong> <%= user.age %></p>
+  </div>
+
+  <a href="/users">Back to Users List</a>
+</body>
+</html>
